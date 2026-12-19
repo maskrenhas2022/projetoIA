@@ -1,0 +1,28 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos privados
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django
+staticfiles/
+media/
+
+# Banco de dados
+*.sqlite3
+*.db
+
+# Editores
+.vscode/
+.idea/
+
+# Testes
+.pytest_cache/
+.coverage
